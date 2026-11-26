@@ -99,6 +99,7 @@ Nele estão as funções para mostrar e cadastrar produtos, gerar pedidos aleat�
 Também é responsável pelas telas e menus apresentados ao usuário. Assim, cada estrutura fica responsável por sua própria função, enquanto o `Main.py` organiza a comunicação entre todas elas.
 
 Divisão de trabalho: 
+
 Estêvão- Desenvolvimento e ajustes das estruturas de dados: responsável pela implementação, modificação e aprimoramento das estruturas utilizadas no projeto, incluindo suas principais funções e operações.
 
 Lucas - Integração e funcionamento do sistema: responsável pelo desenvolvimento do Main.py, conectando as estruturas de dados e implementando as principais funcionalidades do restaurante, como cadastro de produtos, geração de pedidos, preparação e entrega.
