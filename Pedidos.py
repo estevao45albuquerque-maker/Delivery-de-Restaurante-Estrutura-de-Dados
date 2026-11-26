@@ -183,7 +183,8 @@ class ArVL:
 
         return self._rebalancear(no_atual)
 
-
+    def altura(self):
+        return self.root.altura
     def _get_altura(self, no_atual):
         if no_atual is None:
             return 0
