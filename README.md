@@ -103,3 +103,6 @@ Divisão de trabalho:
 Estêvão- Desenvolvimento e ajustes das estruturas de dados: responsável pela implementação, modificação e aprimoramento das estruturas utilizadas no projeto, incluindo suas principais funções e operações.
 
 Lucas - Integração e funcionamento do sistema: responsável pelo desenvolvimento do Main.py, conectando as estruturas de dados e implementando as principais funcionalidades do restaurante, como cadastro de produtos, geração de pedidos, preparação e entrega.
+
+Teste de carga:
+Foi realizado um teste de carga com 100000 inserções de elementos aleatórios na AVL. A árvore apresentou uma altura de 19, mostrando que ela consegue manter uma estrutura estável mesmo que com uma alta quantidade de elementos inseridos.
